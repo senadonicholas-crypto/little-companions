@@ -25,3 +25,7 @@ O diretor escolheu Desktop. Na pasta LC.04F, implementei uma exceção experimen
 LittleCompanions.exe compilado com SHA-256 FBF5CCC7CEBF008CC9B564B483E1148FC88DA87F5FC7AE9193ECF7AACAE4FB65. Aviso CS0649 no campo de simulação fast. Em qa/resultado.txt, quatro rotas simuladas passaram por menu, clique, arraste, duplo clique e intervalo. Seis encontros em 300 segundos simulados. Hash local aceito e amostra divergente rejeitada.
 
 Roteiro original da LC.04F com a LC.04E encerrada. Iniciar LC.04F, cancelar a abertura pelo menu e verificar que nada abre. Dar duplo clique no Alísio e confirmar apenas se confiar na instalação. Verificar uma única abertura do Desktop e observar o Kaspersky. Nenhuma abertura real testada nesta etapa.
+
+## Organização após validação
+
+LC.04F.1 mantida sem recompilação. Versões anteriores e Probe arquivados localmente com verificação SHA-256. Apenas as fontes da versão atual permanecem na árvore principal do GitHub. Abertura real não repetida nesta limpeza. Próxima etapa aguardando aprovação.

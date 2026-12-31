@@ -54,16 +54,18 @@ O projeto começou com três personagens. Gemi se juntou ao grupo na formação 
 
 | Etapa | Decisões e resultados |
 | --- | --- |
-| [00A](RELATORIO_ETAPA_00A.md) a [00C](RELATORIO_ETAPA_00C.md) | A proposta inicial usava Tauri, TypeScript e PixiJS. Com a integração bloqueada, a prova nativa em C# passou nos sete testes manuais. |
-| [01F](RELATORIO_ETAPA_LC_01F.md) | Quatro personagens, 100 sprites e 22 sequências. [Guia de integração](assets/Little_Companions_LC01F/GUIA_INTEGRACAO.md). |
-| [02A](RELATORIO_ETAPA_LC_02A.md) a [02B.1](RELATORIO_ETAPA_LC_02B_1.md) | Janelas transparentes, menu, bandeja, tamanho e correção dos cliques físicos. |
-| [03A](RELATORIO_ETAPA_LC_03A.md) e [03B](RELATORIO_ETAPA_LC_03B.md) | Distâncias individuais e encontros interrompíveis. Lume e Ponto inventam juntos, Lume e Gemi dobram estrelas, Lume e Alísio exploram correntes de ar. Ponto e Gemi costuram uma constelação, Ponto e Alísio soltam pipa, Gemi e Alísio integram o seixo ao céu. |
-| [04A.2](RELATORIO_ETAPA_LC_04A_2.md) a [04E](RELATORIO_ETAPA_LC_04E.md) | Revisão após alerta do Kaspersky, testes simulados e retorno gradual dos atalhos. |
-| [04F e 04F.1](RELATORIO_ETAPA_LC_04F.md) | Antigravity Desktop e recursos incorporados ao executável para funcionar fora da pasta do projeto. O diretor testou os quatro atalhos e não observou alertas nessa versão. |
+| [00A](docs/RELATORIO_ETAPA_00A.md) a [00C](docs/RELATORIO_ETAPA_00C.md) | A proposta inicial usava Tauri, TypeScript e PixiJS. Com a integração bloqueada, a prova nativa em C# passou nos sete testes manuais. |
+| [01F](docs/RELATORIO_ETAPA_LC_01F.md) | Quatro personagens, 100 sprites e 22 sequências. [Guia de integração](assets/Little_Companions_LC01F/GUIA_INTEGRACAO.md). |
+| [02A](docs/RELATORIO_ETAPA_LC_02A.md) a [02B.1](docs/RELATORIO_ETAPA_LC_02B_1.md) | Janelas transparentes, menu, bandeja, tamanho e correção dos cliques físicos. |
+| [03A](docs/RELATORIO_ETAPA_LC_03A.md) e [03B](docs/RELATORIO_ETAPA_LC_03B.md) | Distâncias individuais e encontros interrompíveis. Lume e Ponto inventam juntos, Lume e Gemi dobram estrelas, Lume e Alísio exploram correntes de ar. Ponto e Gemi costuram uma constelação, Ponto e Alísio soltam pipa, Gemi e Alísio integram o seixo ao céu. |
+| [04A.2](docs/RELATORIO_ETAPA_LC_04A_2.md) a [04E](docs/RELATORIO_ETAPA_LC_04E.md) | Revisão após alerta do Kaspersky, testes simulados e retorno gradual dos atalhos. |
+| [04F e 04F.1](docs/RELATORIO_ETAPA_LC_04F.md) | Antigravity Desktop e recursos incorporados ao executável para funcionar fora da pasta do projeto. O diretor testou os quatro atalhos e não observou alertas nessa versão. |
 
 [Andamento completo](STATUS.md) · [Visão inicial](PROJECT.md) · [Código atual](LC.04F.1)
 
 ## Compilar e testar no Windows
+
+A única versão ativa é a **LC.04F.1**. O histórico de desenvolvimento está nos [relatórios](docs/).
 
 Use o PowerShell na raiz desta cópia, com o compilador C# do .NET Framework 4.x de 64 bits disponível no caminho indicado no script.
 

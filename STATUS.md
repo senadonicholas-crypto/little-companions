@@ -2,6 +2,8 @@
 
 Atualizado em 31/12/2026.
 
+**Versão única em uso — LC.04F.1.** O diretor validou os quatro atalhos. As etapas abaixo são históricas. Os relatórios estão em docs/.
+
 | Etapa | Situação | Resultado ou decisão necessária |
 | --- | --- | --- |
 | LC.00A — Auditoria e estruturação | Aprovada | Documentação inicial em RELATORIO_ETAPA_00A.md. |
@@ -31,4 +33,4 @@ LC.04F.1 é a referência funcional para os quatro atalhos. Próxima etapa aguar
 
 Elenco oficial vigente desde LC.01F, ampliando o trio inicial de PROJECT.md — Lume de Bolso (ChatGPT), Ponto (Codex), Gemi (Gemini) e Alísio (Antigravity).
 
-Preservar poc/Probe.exe. A última verificação não localizou Rust, Cargo e componentes do SDK na sessão. Aguardar nova orientação antes de retomar as instalações.
+Probe original preservado no arquivo de recuperação local. A última verificação não localizou Rust, Cargo e componentes do SDK na sessão. Aguardar nova orientação antes de retomar as instalações.
