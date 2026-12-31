@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "project": "Little Companions",
+  "stage": "LC.01F",
+  "assetFormat": "PNG RGBA8",
+  "canvas": {
+    "width": 288,
+    "height": 288,
+    "pivot": {
+      "x": 144,
+      "y": 252
+    }
+  },
+  "defaultDisplaySize": 112,
+  "framePathsRelativeTo": "manifest.json",
+  "characters": {
+    "lume": {
+      "name": "Lume de Bolso",
+      "application": "ChatGPT",
+      "launch": {
+        "type": "url",
+        "target": "https://chatgpt.com/"
+      },
+      "animations": {
+        "idle": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/lume/idle/01.png",
+              "durationMs": 700
+            },
+            {
+              "src": "assets/lume/idle/02.png",
+              "durationMs": 400
+            },
+            {
+              "src": "assets/lume/idle/03.png",
+              "durationMs": 400
+            },
+            {
+              "src": "assets/lume/idle/04.png",
+              "durationMs": 400
+            },
+            {
+              "src": "assets/lume/idle/05.png",
+              "durationMs": 950
+            }
+          ]
+        },
+        "move": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/lume/move/01.png",
+              "durationMs": 125
+            },
+            {
+              "src": "assets/lume/move/02.png",
+              "durationMs": 125
+            },
+            {
+              "src": "assets/lume/move/03.png",
+              "durationMs": 125
+            },
+            {
+              "src": "assets/lume/move/04.png",
+              "durationMs": 125
+            },
+            {
+              "src": "assets/lume/move/05.png",
+              "durationMs": 125
+            },
+            {
+              "src": "assets/lume/move/06.png",
+              "durationMs": 125
+            },
+            {
+              "src": "assets/lume/move/07.png",
+              "durationMs": 125
+            }
+          ]
+        },
+        "work": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/lume/work/01.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/lume/work/02.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/lume/work/03.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/lume/work/04.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/lume/work/05.png",
+              "durationMs": 700
+            }
+          ]
+        },
+        "click": {
+          "loop": false,
+          "completion": "return-idle",
+          "frames": [
+            {
+              "src": "assets/lume/click/01.png",
+              "durationMs": 250
+            },
+            {
+              "src": "assets/lume/click/02.png",
+              "durationMs": 700
+            }
+          ]
+        },
+        "sleep": {
+          "loop": false,
+          "completion": "hold-last",
+          "frames": [
+            {
+              "src": "assets/lume/sleep/01.png",
+              "durationMs": 650
+            },
+            {
+              "src": "assets/lume/sleep/02.png",
+              "durationMs": 1400
+            }
+          ]
+        }
+      }
+    },
+    "ponto": {
+      "name": "Ponto",
+      "application": "Codex",
+      "launch": {
+        "type": "configure-local",
+        "target": null
+      },
+      "animations": {
+        "idle": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/ponto/idle/01.png",
+              "durationMs": 1000
+            },
+            {
+              "src": "assets/ponto/idle/02.png",
+              "durationMs": 850
+            },
+            {
+              "src": "assets/ponto/idle/03.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/ponto/idle/04.png",
+              "durationMs": 650
+            }
+          ]
+        },
+        "move": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/ponto/move/01.png",
+              "durationMs": 145
+            },
+            {
+              "src": "assets/ponto/move/02.png",
+              "durationMs": 145
+            },
+            {
+              "src": "assets/ponto/move/03.png",
+              "durationMs": 145
+            },
+            {
+              "src": "assets/ponto/move/04.png",
+              "durationMs": 145
+            }
+          ]
+        },
+        "work": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/ponto/work/01.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/ponto/work/02.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/ponto/work/03.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/ponto/work/04.png",
+              "durationMs": 750
+            },
+            {
+              "src": "assets/ponto/work/05.png",
+              "durationMs": 550
+            }
+          ]
+        },
+        "build": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/ponto/build/01.png",
+              "durationMs": 500
+            },
+            {
+              "src": "assets/ponto/build/02.png",
+              "durationMs": 500
+            },
+            {
+              "src": "assets/ponto/build/03.png",
+              "durationMs": 750
+            }
+          ]
+        },
+        "click": {
+          "loop": false,
+          "completion": "return-idle",
+          "frames": [
+            {
+              "src": "assets/ponto/click/01.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/ponto/click/02.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/ponto/click/03.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/ponto/click/04.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/ponto/click/05.png",
+              "durationMs": 550
+            }
+          ]
+        },
+        "sleep": {
+          "loop": false,
+          "completion": "hold-last",
+          "frames": [
+            {
+              "src": "assets/ponto/sleep/01.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/ponto/sleep/02.png",
+              "durationMs": 550
+            },
+            {
+              "src": "assets/ponto/sleep/03.png",
+              "durationMs": 800
+            },
+            {
+              "src": "assets/ponto/sleep/04.png",
+              "durationMs": 1500
+            }
+          ]
+        }
+      }
+    },
+    "gemi": {
+      "name": "Gemi",
+      "application": "Gemini",
+      "launch": {
+        "type": "url",
+        "target": "https://gemini.google.com/"
+      },
+      "animations": {
+        "idle": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/gemi/idle/01.png",
+              "durationMs": 1000
+            },
+            {
+              "src": "assets/gemi/idle/02.png",
+              "durationMs": 150
+            },
+            {
+              "src": "assets/gemi/idle/03.png",
+              "durationMs": 220
+            },
+            {
+              "src": "assets/gemi/idle/04.png",
+              "durationMs": 1200
+            }
+          ]
+        },
+        "move": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/gemi/move/01.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/gemi/move/02.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/gemi/move/03.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/gemi/move/04.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/gemi/move/05.png",
+              "durationMs": 140
+            }
+          ]
+        },
+        "work": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/gemi/work/01.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/gemi/work/02.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/gemi/work/03.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/gemi/work/04.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/gemi/work/05.png",
+              "durationMs": 650
+            }
+          ]
+        },
+        "discover": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/gemi/discover/01.png",
+              "durationMs": 400
+            },
+            {
+              "src": "assets/gemi/discover/02.png",
+              "durationMs": 400
+            },
+            {
+              "src": "assets/gemi/discover/03.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/gemi/discover/04.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/gemi/discover/05.png",
+              "durationMs": 750
+            }
+          ]
+        },
+        "click": {
+          "loop": false,
+          "completion": "return-idle",
+          "frames": [
+            {
+              "src": "assets/gemi/click/01.png",
+              "durationMs": 150
+            },
+            {
+              "src": "assets/gemi/click/02.png",
+              "durationMs": 150
+            },
+            {
+              "src": "assets/gemi/click/03.png",
+              "durationMs": 150
+            },
+            {
+              "src": "assets/gemi/click/04.png",
+              "durationMs": 150
+            },
+            {
+              "src": "assets/gemi/click/05.png",
+              "durationMs": 600
+            }
+          ]
+        },
+        "sleep": {
+          "loop": false,
+          "completion": "hold-last",
+          "frames": [
+            {
+              "src": "assets/gemi/sleep/01.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/gemi/sleep/02.png",
+              "durationMs": 650
+            },
+            {
+              "src": "assets/gemi/sleep/03.png",
+              "durationMs": 850
+            },
+            {
+              "src": "assets/gemi/sleep/04.png",
+              "durationMs": 1400
+            }
+          ]
+        }
+      }
+    },
+    "alisio": {
+      "name": "Alísio",
+      "application": "Antigravity",
+      "launch": {
+        "type": "configure-local",
+        "target": null
+      },
+      "animations": {
+        "idle": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/alisio/idle/01.png",
+              "durationMs": 240
+            },
+            {
+              "src": "assets/alisio/idle/02.png",
+              "durationMs": 240
+            },
+            {
+              "src": "assets/alisio/idle/03.png",
+              "durationMs": 240
+            },
+            {
+              "src": "assets/alisio/idle/04.png",
+              "durationMs": 240
+            },
+            {
+              "src": "assets/alisio/idle/05.png",
+              "durationMs": 240
+            },
+            {
+              "src": "assets/alisio/idle/06.png",
+              "durationMs": 240
+            }
+          ]
+        },
+        "move": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/alisio/move/01.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/alisio/move/02.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/alisio/move/03.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/alisio/move/04.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/alisio/move/05.png",
+              "durationMs": 140
+            },
+            {
+              "src": "assets/alisio/move/06.png",
+              "durationMs": 140
+            }
+          ]
+        },
+        "work": {
+          "loop": true,
+          "completion": "repeat",
+          "frames": [
+            {
+              "src": "assets/alisio/work/01.png",
+              "durationMs": 260
+            },
+            {
+              "src": "assets/alisio/work/02.png",
+              "durationMs": 260
+            },
+            {
+              "src": "assets/alisio/work/03.png",
+              "durationMs": 260
+            },
+            {
+              "src": "assets/alisio/work/04.png",
+              "durationMs": 260
+            },
+            {
+              "src": "assets/alisio/work/05.png",
+              "durationMs": 260
+            },
+            {
+              "src": "assets/alisio/work/06.png",
+              "durationMs": 400
+            }
+          ]
+        },
+        "click": {
+          "loop": false,
+          "completion": "return-idle",
+          "frames": [
+            {
+              "src": "assets/alisio/click/01.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/alisio/click/02.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/alisio/click/03.png",
+              "durationMs": 180
+            },
+            {
+              "src": "assets/alisio/click/04.png",
+              "durationMs": 600
+            }
+          ]
+        },
+        "sleep": {
+          "loop": false,
+          "completion": "hold-last",
+          "frames": [
+            {
+              "src": "assets/alisio/sleep/01.png",
+              "durationMs": 450
+            },
+            {
+              "src": "assets/alisio/sleep/02.png",
+              "durationMs": 550
+            },
+            {
+              "src": "assets/alisio/sleep/03.png",
+              "durationMs": 700
+            },
+            {
+              "src": "assets/alisio/sleep/04.png",
+              "durationMs": 1400
+            }
+          ]
+        }
+      }
+    }
+  }
+}

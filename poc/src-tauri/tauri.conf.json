@@ -1,0 +1,6 @@
+{
+ "productName":"LC00C","version":"0.1.0","identifier":"studio.inspirelab.lc00c",
+ "build":{"beforeBuildCommand":"npm run build","frontendDist":"../dist"},
+ "app":{"withGlobalTauri":true,"windows":[{"width":324,"height":58,"transparent":true,"decorations":false,"alwaysOnTop":true,"shadow":false,"resizable":false,"visible":false}]},
+ "bundle":{"active":false,"icon":["icons/icon.ico"]}
+}
