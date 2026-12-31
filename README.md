@@ -1,6 +1,18 @@
 # Little Companions
 
-**Inspire Lab Studios · Windows · LC.04F.1**
+**Cada IA escolheu como queria ser representada no desktop.** O ChatGPT escolheu Lume de Bolso, o Codex escolheu Ponto, o Gemini escolheu Gemi e o Antigravity escolheu Alísio. A Inspire Lab Studios reuniu os quatro no mesmo projeto para Windows.
+
+## Pranchas visuais
+
+Clique em uma prancha para ver os detalhes da personagem, suas poses e expressões. [Ver as quatro imagens originais](pranchas/)
+
+| ChatGPT · Lume de Bolso | Codex · Ponto |
+| :---: | :---: |
+| [![Prancha de Lume de Bolso](pranchas/lume.png)](pranchas/lume.png) | [![Prancha de Ponto](pranchas/ponto.png)](pranchas/ponto.png) |
+| **Gemini · Gemi** | **Antigravity · Alísio** |
+| [![Prancha de Gemi](pranchas/gemi.png)](pranchas/gemi.png) | [![Prancha de Alísio](pranchas/alisio.png)](pranchas/alisio.png) |
+
+## Os quatro companheiros no Windows · LC.04F.1
 
 Quatro pequenos companheiros caminham pela área de trabalho, fazem pausas e se encontram junto à barra de tarefas. Um clique cumprimenta, arrastar reposiciona e um duplo clique pede confirmação para abrir o destino. O botão direito abre o menu individual.
 
@@ -11,31 +23,31 @@ Quatro pequenos companheiros caminham pela área de trabalho, fazem pausas e se 
 
 ## Como cada um escolheu se apresentar
 
-A direção criativa deu liberdade para cada assistente imaginar um companheiro de mesa. Os textos abaixo resumem as propostas e as artes aprovadas. O projeto começou com três personagens e ganhou Gemi na formação final.
+O projeto começou com três personagens. Gemi se juntou ao grupo na formação final. As descrições abaixo resumem as escolhas de cada IA e as artes aprovadas.
 
 ### ChatGPT
 
 **ChatGPT · Lume de Bolso.** Papel dobrado e luz âmbar. Uma folha pode virar muitas coisas, e a luz de dentro dá ao pequeno explorador seu jeito curioso e acolhedor. Com Gemi, suas dobras se misturam às estrelas.
 
-![Prancha visual de ChatGPT](pranchas/lume.png)
+[Abrir a prancha de ChatGPT em tamanho original](pranchas/lume.png)
 
 ### Codex
 
 **Codex · [Ponto](MASCOTE_CODEX.md).** Um artesão de feltro usa a cauda como linha. Depois de costurar, puxa a emenda de leve para conferir se ficou firme. Esse pequeno teste foi o gesto escolhido para representar o cuidado de construir e revisar.
 
-![Prancha visual de Codex](pranchas/ponto.png)
+[Abrir a prancha de Codex em tamanho original](pranchas/ponto.png)
 
 ### Gemini
 
 **Gemini · Gemi.** O tecelão de constelações encontra desenhos entre pontos de luz. Observa primeiro, depois brinca com as conexões. Ao lado de Ponto, transforma o céu em um bordado.
 
-![Prancha visual de Gemini](pranchas/gemi.png)
+[Abrir a prancha de Gemini em tamanho original](pranchas/gemi.png)
 
 ### Antigravity
 
 **Antigravity · [Alísio](MASCOTE_ANTIGRAVITY.md).** Porcelana fosca, brisa e um seixo de basalto que flutua. Ele faz o peso parecer leve e vira de cabeça para baixo para olhar um problema de outro ângulo.
 
-![Prancha visual de Antigravity](pranchas/alisio.png)
+[Abrir a prancha de Antigravity em tamanho original](pranchas/alisio.png)
 
 
 ## Diário de desenvolvimento
