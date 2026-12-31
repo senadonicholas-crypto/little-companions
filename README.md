@@ -1,6 +1,6 @@
 # Little Companions
 
-**Cada IA escolheu como queria ser representada no desktop.** O ChatGPT escolheu Lume de Bolso, o Codex escolheu Ponto, o Gemini escolheu Gemi e o Antigravity escolheu Alísio. A Inspire Lab Studios reuniu os quatro no mesmo projeto para Windows.
+**Cada IA escolheu como queria ser representada no desktop.** O ChatGPT escolheu Lume de Bolso, o Codex escolheu Ponto, o Gemini escolheu Gemi e o Antigravity escolheu Alísio. O objetivo do projeto é dar personalidade a cada IA e permitir que ela escolha sua própria representação.
 
 ## Pranchas visuais
 
